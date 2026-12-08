@@ -1,0 +1,10 @@
+{
+  "description": "Professional home care services across the UK. Personalised care for the elderly, dementia support, live-in care, domiciliary care and more. Based in Crawley, West Sussex.",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
