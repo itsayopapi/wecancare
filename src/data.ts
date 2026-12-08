@@ -1,13 +1,3 @@
-import careAtHome from '/images/care-at-home.png'
-import dailyLiving from '/images/daily-living.png'
-import gardenCompanionship from '/images/garden-companionship.png'
-import sharedMemories from '/images/shared-memories.png'
-import woodland from '/images/woodland.jpg'
-import homeInterior from '/images/home-interior.jpg'
-import flowers from '/images/flowers.jpg'
-import london from '/images/london.jpg'
-import carePlanning from '/images/care-planning.jpg'
-import ogImage from '/images/og-image.jpg'
 export type IconName = 'arrow' | 'chevron' | 'heart' | 'home' | 'sun' | 'moon' | 'check' | 'phone' | 'plus' | 'menu' | 'close';
 
 export const groups = [
@@ -42,15 +32,15 @@ export const faqs = [
 export const btn = 'inline-flex min-h-12 items-center justify-center gap-5 rounded-full bg-[#274c3c] px-6 py-3 text-sm font-medium text-white transition hover:bg-[#173728] focus-visible:ring-2 focus-visible:ring-[#b65b45] focus-visible:ring-offset-4';
 
 export const photos = {
-  home: [careAtHome, 'A carer and an older woman sharing a happy moment at home'],
-  kitchen: [dailyLiving, 'An older man and his carer preparing fresh vegetables together'],
-  garden: [gardenCompanionship, 'An older woman enjoying a garden walk with her carer'],
-  memories: [sharedMemories, 'Looking through family photographs together over a cup of tea'],
-  woodland: [woodland, 'Sunlight falling through a peaceful green woodland'],
-  interior: [homeInterior, 'A light-filled, welcoming home interior'],
-  flowers: [flowers, 'Flowers bringing a gentle touch of colour to the day'],
-  london: [london, 'A view across London and its familiar landmarks'],
-  planning: [carePlanning, 'Writing down thoughts and plans in a notebook'],
+  home: ['/images/care-at-home.png', 'A carer and an older woman sharing a happy moment at home'],
+  kitchen: ['/images/daily-living.png', 'An older man and his carer preparing fresh vegetables together'],
+  garden: ['/images/garden-companionship.png', 'An older woman enjoying a garden walk with her carer'],
+  memories: ['/images/shared-memories.png', 'Looking through family photographs together over a cup of tea'],
+  woodland: ['/images/woodland.jpg', 'Sunlight falling through a peaceful green woodland'],
+  interior: ['/images/home-interior.jpg', 'A light-filled, welcoming home interior'],
+  flowers: ['/images/flowers.jpg', 'Flowers bringing a gentle touch of colour to the day'],
+  london: ['/images/london.jpg', 'A view across London and its familiar landmarks'],
+  planning: ['/images/care-planning.png', 'Writing down thoughts and plans in a notebook'],
 } as const;
 
 export type PhotoKey = keyof typeof photos;
