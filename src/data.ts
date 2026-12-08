@@ -32,15 +32,15 @@ export const faqs = [
 export const btn = 'inline-flex min-h-12 items-center justify-center gap-5 rounded-full bg-[#274c3c] px-6 py-3 text-sm font-medium text-white transition hover:bg-[#173728] focus-visible:ring-2 focus-visible:ring-[#b65b45] focus-visible:ring-offset-4';
 
 export const photos = {
-  home: ['data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAACBJREFUeNpiYGBgAQD/AP///3/wD//G1TgAAAABJRU5CKkJvb2w=', 'A carer and an older woman sharing a happy moment at home'],
-  kitchen: ['data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAACBJREFUeNpiYGBgAQD/AP///3/wD//G1TgAAAABJRU5CKkJvb2w=', 'An older man and his carer preparing fresh vegetables together'],
-  garden: ['data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAACBJREFUeNpiYGBgAQD/AP///3/wD//G1TgAAAABJRU5CKkJvb2w=', 'An older woman enjoying a garden walk with her carer'],
-  memories: ['data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAACBJREFUeNpiYGBgAQD/AP///3/wD//G1TgAAAABJRU5CKkJvb2w=', 'Looking through family photographs together over a cup of tea'],
-  woodland: ['data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAACBJREFUeNpiYGBgAQD/AP///3/wD//G1TgAAAABJRU5CKkJvb2w=', 'Sunlight falling through a peaceful green woodland'],
-  interior: ['data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAACBJREFUeNpiYGBgAQD/AP///3/wD//G1TgAAAABJRU5CKkJvb2w=', 'A light-filled, welcoming home interior'],
-  flowers: ['data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAACBJREFUeNpiYGBgAQD/AP///3/wD//G1TgAAAABJRU5CKkJvb2w=', 'Flowers bringing a gentle touch of colour to the day'],
-  london: ['data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAACBJREFUeNpiYGBgAQD/AP///3/wD//G1TgAAAABJRU5CKkJvb2w=', 'A view across London and its familiar landmarks'],
-  planning: ['data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAACBJREFUeNpiYGBgAQD/AP///3/wD//G1TgAAAABJRU5CKkJvb2w=', 'Writing down thoughts and plans in a notebook'],
+  home: ['/images/care-at-home.png', 'A carer and an older woman sharing a happy moment at home'],
+  kitchen: ['/images/daily-living.png', 'An older man and his carer preparing fresh vegetables together'],
+  garden: ['/images/garden-companionship.png', 'An older woman enjoying a garden walk with her carer'],
+  memories: ['/images/shared-memories.png', 'Looking through family photographs together over a cup of tea'],
+  woodland: ['/images/woodland.jpg', 'Sunlight falling through a peaceful green woodland'],
+  interior: ['/images/home-interior.jpg', 'A light-filled, welcoming home interior'],
+  flowers: ['/images/flowers.jpg', 'Flowers bringing a gentle touch of colour to the day'],
+  london: ['/images/london.jpg', 'A view across London and its familiar landmarks'],
+  planning: ['/images/care-planning.png', 'Writing down thoughts and plans in a notebook'],
 } as const;
 
 export type PhotoKey = keyof typeof photos;
