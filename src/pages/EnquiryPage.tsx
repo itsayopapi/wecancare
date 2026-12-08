@@ -1,4 +1,4 @@
-import { Enquiry } from '../components/Enquiry';
+import { Enquiry } from "../components/Enquiry";
 
 interface EnquiryPageProps {
   brochure: boolean;
