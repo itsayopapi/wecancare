@@ -74,24 +74,24 @@ export const faqs = [
 ];
 
 export const photos = {
-  home: ["care-at-home.png", "A carer and an older woman sharing a happy moment at home"],
+  home: ["/images/care-at-home.png", "A carer and an older woman sharing a happy moment at home"],
   kitchen: [
-    "daily-living.png",
+    "/images/daily-living.png",
     "An older man and his carer preparing fresh vegetables together",
   ],
   garden: [
-    "garden-companionship.png",
+    "/images/garden-companionship.png",
     "An older woman enjoying a garden walk with her carer",
   ],
   memories: [
-    "shared-memories.png",
+    "/images/shared-memories.png",
     "Looking through family photographs together over a cup of tea",
   ],
-  woodland: ["woodland.jpg", "Sunlight falling through a peaceful green woodland"],
-  interior: ["home-interior.jpg", "A light-filled, welcoming home interior"],
-  flowers: ["flowers.jpg", "Flowers bringing a gentle touch of colour to the day"],
-  london: ["london.jpg", "A view across London and its familiar landmarks"],
-  planning: ["care-planning.jpg", "Writing down thoughts and plans in a notebook"],
+  woodland: ["/images/woodland.jpg", "Sunlight falling through a peaceful green woodland"],
+  interior: ["/images/home-interior.jpg", "A light-filled, welcoming home interior"],
+  flowers: ["/images/flowers.jpg", "Flowers bringing a gentle touch of colour to the day"],
+  london: ["/images/london.jpg", "A view across London and its familiar landmarks"],
+  planning: ["/images/care-planning.jpg", "Writing down thoughts and plans in a notebook"],
 } as const;
 
 export type PhotoKey = keyof typeof photos;
