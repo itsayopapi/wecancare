@@ -9,7 +9,7 @@ export function Home() {
       <section className="relative mx-auto grid max-w-[1536px] items-center gap-10 px-6 my-20 pb-12 pt-12 md:grid-cols-2 md:gap-8 md:pb-16 md:pt-16 lg:min-h-[660px] lg:grid-cols-[1.05fr_1fr] lg:gap-12 lg:px-10 lg:py-16 xl:gap-20 xl:px-16 xl:py-20">
         <div className="relative z-10 min-w-0 pb-2">
           <Eyebrow>Good care. Great connections.</Eyebrow>
-          <h1 className="max-w-2xl font-serif text-[56px] leading-[1.04] tracking-[-2px] md:text-[64px] lg:text-[76px] xl:text-[88px] 2xl:text-[96px]">
+          <h1 className="max-w-2xl font-serif text-[56px] leading-[1.04] tracking-[-1px] sm:tracking-[-2px] md:text-[64px] lg:text-[76px] xl:text-[88px] 2xl:text-[96px]">
             There’s no
             <br />
             place like{" "}
@@ -153,7 +153,7 @@ export function Home() {
         </div>
       </section>
       <section className="mx-4 my-16 grid items-center gap-10 rounded-[28px] bg-[#e9eddf] p-10 md:mx-8 md:grid-cols-2 md:p-20 lg:mx-10 xl:mx-auto xl:max-w-[1312px] xl:p-24">
-        <div className="relative h-[350px] overflow-hidden rounded-[150px_150px_20px_20px] md:h-[430px]">
+        <div className="relative h-[300px] overflow-hidden rounded-[150px_150px_20px_20px] md:h-[430px]">
           <CareImage photo="garden" />
         </div>
         <div className="max-w-lg">

@@ -48,7 +48,7 @@ export function Page({ page, title, isEnquiry }: PageProps) {
               </div>
             )}
           </div>
-          <div className="h-[300px] overflow-hidden rounded-t-[140px] rounded-b-3xl md:h-[390px]">
+          <div className="h-[240px] overflow-hidden rounded-t-[140px] rounded-b-3xl md:h-[390px]">
             <CareImage key={page} photo={pagePhotos[page] || "woodland"} />
           </div>
         </div>

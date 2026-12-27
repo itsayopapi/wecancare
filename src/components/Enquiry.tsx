@@ -6,7 +6,7 @@ export function Enquiry({ brochure = false }: { brochure?: boolean }) {
   const [sent, setSent] = useState(false);
   const [error, setError] = useState("");
   return (
-    <div className="rounded-3xl border border-[#dedfd3] bg-white p-6 md:p-10">
+    <div className="mx-auto max-w-md lg:max-w-xl rounded-3xl border border-[#dedfd3] bg-white p-6 md:p-10">
       <h2 className="font-serif text-3xl">
         {brochure ? "Your guide to care at home" : "Let’s find your next step"}
       </h2>
